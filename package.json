@@ -1,0 +1,12 @@
+{
+  "name": "hanja-meaning-app",
+  "version": "1.0.0",
+  "description": "한자 핵심 의미를 설명하는 Node.js 앱",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
